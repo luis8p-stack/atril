@@ -1,4 +1,4 @@
-# Atril 1.4 · lector de acordes
+# Atril 1.5 · lector de acordes
 
 Lector de cancioneros en PDF: elige una canción, súbela o bájala por semitonos, prueba cada acorde con sonido de piano, corrige, mueve, borra o agrega acordes, simplifica (Fmaj7 → F) y guarda los cambios dentro del mismo PDF.
 
@@ -6,11 +6,11 @@ Todo funciona dentro del navegador: los PDF nunca se suben a ningún servidor.
 
 ## Abrir
 
-`https://luis8p-stack.github.io/atril/`
+`https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`
 
 ## Instalar en Android
 
-1. Abre la dirección en **Chrome** **importante, tiene que ser chrome**
+1. Abre la dirección en **Chrome**.
 2. Toca **Instalar app** (botón de la barra de Atril o menú ⋮ → *Instalar app*).
 3. Atril queda en la pantalla de inicio, se abre a pantalla completa y funciona sin internet.
 
