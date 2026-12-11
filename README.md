@@ -6,11 +6,11 @@ Todo funciona dentro del navegador: los PDF nunca se suben a ningún servidor.
 
 ## Abrir
 
-`https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`
+`https://luis8p-stack.github.io/atril/`
 
 ## Instalar en Android
 
-1. Abre la dirección en **Chrome**.
+1. Abre la dirección en **Chrome** **importante, tiene que ser chrome**
 2. Toca **Instalar app** (botón de la barra de Atril o menú ⋮ → *Instalar app*).
 3. Atril queda en la pantalla de inicio, se abre a pantalla completa y funciona sin internet.
 
