@@ -6,7 +6,7 @@ Todo funciona dentro del navegador: los PDF nunca se suben a ningún servidor.
 
 ## Abrir
 
-`https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`
+[https://luis8p-stack.github.io/atril/](https://luis8p-stack.github.io/atril/)
 
 ## Instalar en Android
 
