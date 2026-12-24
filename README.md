@@ -1,4 +1,4 @@
-# Atril 1.9 · lector de acordes
+# Atril 2.3 · lector de acordes
 
 Lector de cancioneros en PDF: elige una canción, súbela o bájala por semitonos, prueba cada acorde con sonido de piano, corrige, mueve, borra o agrega acordes, simplifica (Fmaj7 → F) y guarda los cambios dentro del mismo PDF.
 
