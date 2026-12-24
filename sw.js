@@ -1,5 +1,5 @@
 // Atril · service worker: funciona sin conexión y recibe PDFs desde el menú Compartir.
-const VERSION = 'atril-2.3';
+const VERSION = 'atril-2.4';
 const SHARED = 'atril-compartido';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
